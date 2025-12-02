@@ -1,0 +1,5 @@
+[2025-12-02 14:58:38] ✅ 获取项目信息: https://github.com/theposch/gmail-mcp
+[2025-12-02 14:59:15] ✅ 阅读代码: Python项目，入口点为gmail:main
+[2025-12-02 15:00:30] ✅ 修改配置文件: 修改name为iflow-mcp_gmail，scripts为iflow-mcp_gmail
+[2025-12-02 15:05:00] ✅ 构建项目: uv build成功
+[2025-12-02 15:06:30] ✅ 本地测试: 服务器能正常启动，需要Google凭证进行完整测试
